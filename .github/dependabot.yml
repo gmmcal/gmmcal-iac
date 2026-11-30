@@ -9,6 +9,8 @@ updates:
     directories:
       - "/prod/**/*"
     open-pull-requests-limit: 50
+    cooldown:
+      default-days: 0
     commit-message:
       prefix: "OPT"
     schedule:
@@ -23,6 +25,8 @@ updates:
     directories:
       - "/prod/**/*"
     open-pull-requests-limit: 50
+    cooldown:
+      default-days: 0
     commit-message:
       prefix: "OPT"
     schedule:
