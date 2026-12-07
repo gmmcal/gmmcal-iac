@@ -12,13 +12,13 @@ workflows:
         - 'aws-actions/configure-aws-credentials@v6.3.1'
         - 'borchero/terraform-plan-comment@v3.2.0'
         - 'gruntwork-io/terragrunt-action@v3.4.1'
-        - 'jdx/mise-action@v5.3.0'
+        - 'jdx/mise-action@v5.4.0'
     '.github/workflows/pull_request.yml':
         - 'actions/checkout@v7.0.1'
         - 'aws-actions/configure-aws-credentials@v6.3.1'
         - 'borchero/terraform-plan-comment@v3.2.0'
         - 'gruntwork-io/terragrunt-action@v3.4.1'
-        - 'jdx/mise-action@v5.3.0'
+        - 'jdx/mise-action@v5.4.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -52,8 +52,8 @@ dependencies:
         commit: 'sha1-c1ecc8f748cd28cdeabf76dab3cccde4ce692fe4'
         owner_id: 216188
         repo_id: 738284564
-    'jdx/mise-action@v5.3.0':
-        ref: 'v5.3.0'
-        commit: 'sha1-924e7c586e33d7d4bae9c14e26c5d22e2beb6e78'
+    'jdx/mise-action@v5.4.0':
+        ref: 'v5.4.0'
+        commit: 'sha1-3277a0f272901982804abc53abd93520db809be4'
         owner_id: 216188
         repo_id: 738284564
