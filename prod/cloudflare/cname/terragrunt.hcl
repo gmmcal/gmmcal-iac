@@ -3,7 +3,7 @@ include "root" {
 }
 
 terraform {
-  source = "git::https://www.github.com/gmmcal/gmmcal-iac-modules.git//modules/cloudflare/dns?ref=v0.3.8"
+  source = "git::https://www.github.com/gmmcal/gmmcal-iac-modules.git//modules/cloudflare/dns?ref=v0.3.9"
 }
 
 inputs = {
