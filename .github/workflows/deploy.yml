@@ -61,7 +61,7 @@ jobs:
           mkdir -p ${{ github.workspace }}/.terragrunt/provider-cache
 
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v6.3.1
+        uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           aws-region: eu-west-1
           role-to-assume: ${{ vars.GH_ROLE_ARN }}
@@ -127,7 +127,7 @@ jobs:
           mkdir -p ${{ github.workspace }}/.terragrunt/provider-cache
 
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v6.3.1
+        uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           aws-region: eu-west-1
           role-to-assume: ${{ vars.GH_ROLE_ARN }}
